@@ -45,6 +45,9 @@ Played volleyball for 12 years
 
 
 ##Contact Information 
+Milica Nisavic
+nisavicmilica@hotmail.rs  (509) 768-6824
+240 S. Cheney Spangle Rd, Cheney, WA, 99004   
 
 ##Education
 1. High School
